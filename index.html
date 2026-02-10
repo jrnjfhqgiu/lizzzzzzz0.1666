@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Juego San Valentín</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Pantalla de inicio -->
+<div id="inicio" class="pantalla active">
+  <h1>Inicia el juego mi amorrrrrr ❤️</h1>
+  <button id="btnEmpezar">Empezar</button>
+  <div id="corazonesInicio"></div>
+  <!-- Música de fondo -->
+  <audio id="musicaFondo" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+  </audio>
+</div>
+
+<!-- Nivel 1: Puzzle -->
+<div id="nivel1" class="pantalla">
+  <h2>Completa el puzzle</h2>
+  <div id="puzzleContainer"></div>
+  <div id="nivel1Frase" class="oculto">
+    <p>Todo tiene sentido cuando estamos juntas, porque siempre encontramos la manera de encajar.</p>
+    <button class="btnContinuar" data-next="nivel2">Continuar</button>
+  </div>
+</div>
+
+<!-- Nivel 2: Sopa de letras -->
+<div id="nivel2" class="pantalla">
+  <h2>Sopa de letras</h2>
+  <div id="sopaContainer"></div>
+  <div id="nivel2Frase" class="oculto">
+    <button class="btnContinuar" data-next="nivel3">Continuar</button>
+  </div>
+</div>
+
+<!-- Nivel 3: Corazones flotantes -->
+<div id="nivel3" class="pantalla">
+  <h2>Haz clic en los corazones</h2>
+  <div id="corazonesContainer"></div>
+  <div id="nivel3Frase" class="oculto">
+    <button class="btnContinuar" data-next="nivel4">Continuar</button>
+  </div>
+</div>
+
+<!-- Nivel 4: Contador -->
+<div id="nivel4" class="pantalla">
+  <h2>Espera 16 segundos sin tocar nada</h2>
+  <div id="contador"></div>
+  <div id="nivel4Frase" class="oculto">
+    <button class="btnContinuar" data-next="nivel5">Continuar</button>
+  </div>
+</div>
+
+<!-- Nivel 5: Pantalla final -->
+<div id="nivel5" class="pantalla">
+  <h2>¿Quieres ser mi San Valentín? ❤️</h2>
+  <button id="btnSi">Sí</button>
+  <button id="btnNo">No</button>
+  <div id="mensajeFinal" class="oculto">
+    <p>Te amo sin importar qué y siempre lo haré.</p>
+    <p>Con amor, Day ❤️</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
